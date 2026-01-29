@@ -13,17 +13,44 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.places-appreact-native",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.anonymous.places_appreact_native"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@rnmapbox/maps",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow app access your camera",
+          "photosPermission": "Allow app access your photos.",
+          "locationAlwaysAndWhenInUsePermission": "Allow app to use your location."
+        }
+      ],
+      "expo-font",
+      "expo-maps"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7f28d5af-d8ea-4b21-afae-8a025a5f8d59"
+      }
+    },
+    "owner": "ernestechie"
   }
 }
